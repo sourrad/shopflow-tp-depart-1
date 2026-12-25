@@ -1,21 +1,5 @@
 # Énoncés des TPs
 
-
-## Mémo du poste (Codespaces)
-
-| Besoin | Commande |
-|---|---|
-| Vérifier que le poste est prêt | `./scripts/verifier-poste.sh` (ou `--up` pour relancer l'infrastructure) |
-| Compiler tout le projet | `mvn -q install -DskipTests` |
-| Lancer un service | `./scripts/lancer.sh catalog-service` (mémoire limitée) |
-| Tout lancer / tout arrêter | `./scripts/demarrer-tout.sh` / `./scripts/arreter-tout.sh` |
-| Ouvrir une interface web (Eureka, Zipkin, Kafka UI) | onglet **PORTS** → ligne du port → icône globe |
-| Vérifier un TP | `./scripts/verifier-tp.sh <n>` |
-| Rendre un TP | `git add -A && git commit -m "TP<n>" && git push` |
-| En retard : repartir de la solution du TP n | `./scripts/rattraper.sh <n>` |
-
-## Les 12 TPs
-
 | TP | Jour | Sujet | Durée | Départ |
 |---|---|---|---|---|
 | [TP1](TP01.md) | Jour 1 | Projet Maven multi-module | 45 min | `debut-formation` |

@@ -5,7 +5,6 @@
 #  ./scripts/verifier-poste.sh --up     -> démarre l'infrastructure puis vérifie (attend Keycloak)
 # =====================================================================
 set -u
-export MSYS_NO_PATHCONV=1   # Git Bash (Windows) : ne pas réécrire /opt/... en chemin Windows
 cd "$(dirname "$0")/.."
 KO=0
 ok()  { echo "  ✓ $1"; }

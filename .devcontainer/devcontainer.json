@@ -45,7 +45,6 @@
       ],
       "settings": {
         "java.configuration.updateBuildConfiguration": "automatic",
-        "rest-client.previewResponseInUntitledDocument": true,
         "java.jdt.ls.vmargs": "-XX:+UseParallelGC -Xmx1500m",
         "spring-boot.ls.java.heap.max": "512m",
         "files.exclude": { "**/target": true },
